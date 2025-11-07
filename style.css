@@ -497,22 +497,26 @@ background-size: cover;
    border: none;
 }
 .coment-box{
+display: grid;
+place-items: center;
 height: 600px;
 width: 2100px;
-
 margin-top: 70px;
 background-image:url(discover-bg.2cff1bd813cb7e77.png);
 background-size: cover;
 }
-#illiyeen-comment-box{
-    width: 526px;
+.deep-comment{
+    width:25%;
     height: 315px ;
-   margin-left: 40%;
-   margin-top:150px;
-   background-color: white;
-   font-size: 18px;
-   align-items: center;
-
+    display: flex;
+    justify-content: center;
+   background-color:white;
+   margin: 0 auto;
+   text-align: center;
+   font-size: 22px;
+   border-radius: 15px;
+   line-height: 1.6;
+ 
 }
 .foot-panel1{
     -webkit-tap-highlight-color :rgba(0, 0, 0, 0);
